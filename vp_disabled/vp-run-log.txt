@@ -1,0 +1,116 @@
+VIETPLUS RUN-ONCE – 2026-08-24 05:58:26 UTC
+======================================================================
+
+######################################################################
+# vp_build_pages.php  –  Dung lai About Us + Contact bang widget Elementor (tieng Anh)
+######################################################################
+=================================================================
+ VP_BUILD_PAGES   >>> AP DUNG THAT <<<
+=================================================================
+
+  #126  About Us    cu:  13038 bytes  ->  moi:  40568 bytes  (5 section, widget that)
+  #119  Contact     cu:  10833 bytes  ->  moi:  11150 bytes  (2 section, widget that)
+
+=================================================================
+ DA DUNG XONG 2 trang bang widget Elementor that (100% tieng Anh).
+ Form Contact luu vao DB: wp-admin > Elementor > Submissions
+ Backup ban cu nam trong /vp_backup.
+=================================================================
+
+######################################################################
+# vp_english.php  –  Quet sach tieng Viet toan site + doi ngon ngu WordPress
+######################################################################
+=================================================================
+ VP_ENGLISH   >>> CHE DO AP DUNG THAT <<<
+=================================================================
+
+[1] NGON NGU WORDPRESS
+    Hien tai : en_US (mac dinh)
+    Se doi   : English (United States)
+
+[2] TEN SITE
+    Site title   "vietplus"  (da la tieng Anh)
+    Tagline      ""  (da la tieng Anh)
+
+[3] TIEU DE TRANG / TEMPLATE
+    #8    elementor_library "Bộ công cụ mặc định" -> "Default Kit"
+    #3    page             "Chính sách bảo mật" -> "Privacy Policy"
+    #2    page             "Trang mẫu" -> "Trang mẫu"   (chua co ban dich)
+    #1    post             "Chào tất cả mọi người!" -> "Chào tất cả mọi người!"   (chua co ban dich)
+    #4    wp_navigation    "Điều hướng" -> "Điều hướng"   (chua co ban dich)
+
+[4] NOI DUNG ELEMENTOR
+    --- #19 Elementor Header #19 ---
+        x1  Yêu Cầu Báo Giá
+             -> Request a Quote
+
+[5] MENU
+
+=================================================================
+ CON SOT LAI 3 cho co tieng Viet (chua co ban dich):
+
+   [post title #2]
+     Trang mẫu
+   [post title #1]
+     Chào tất cả mọi người!
+   [post title #4]
+     Điều hướng
+
+   >> Gui danh sach nay cho Claude de bo sung ban dich roi chay lai.
+
+-----------------------------------------------------------------
+ DA AP DUNG 3 thay doi. Backup nam trong /vp_backup.
+ Mo lai site va bam Ctrl+F5.
+=================================================================
+
+######################################################################
+# vp_fix_columns.php  –  Sua hang 3 cot bi vo thanh 2+1
+######################################################################
+=================================================================
+ VP_FIX_COLUMNS   >>> AP DUNG THAT <<<
+=================================================================
+ 32%  -> 31.2%   |   khe 24px -> 20px
+
+  #140  products                  4 the sua width, 0 hang sua khe
+  #141  juice                     2 the sua width, 0 hang sua khe
+  #142  canned-fruits             2 the sua width, 0 hang sua khe
+  #143  canned-vegetables         2 the sua width, 0 hang sua khe
+  #144  iqf-frozen                2 the sua width, 0 hang sua khe
+  #145  industrial-ingredients    2 the sua width, 0 hang sua khe
+  #146  oem-private-label         2 the sua width, 0 hang sua khe
+
+=================================================================
+ DA SUA 16 the. Backup nam trong /vp_backup.
+ Mo lai trang va bam Ctrl+F5 – cac hang se dung 3 cot.
+=================================================================
+
+######################################################################
+# vp_header.php  –  Can doi lai header + responsive
+######################################################################
+=================================================================
+ VP_HEADER – post #19   >>> AP DUNG THAT <<<
+=================================================================
+
+Logo dang dung : http://localhost/VietPlus/wp-content/uploads/2026/08/44614080664565c41fde5b3514c44b12731e0ee2.png
+Kich thuoc cu  : 2910 bytes
+Kich thuoc moi : 5081 bytes
+
+NHUNG GI DUOC SUA
+  1. Sua key can le sai: "justify_content" -> "flex_justify_content"
+     (key cu Elementor khong doc, nen logo/menu/nut khong duoc dan deu ra 2 ben)
+  2. Khoang cach:  gap 50px -> 32px | tablet 20px | mobile 12px
+  3. Le trong  :  14/48px | tablet 12/24px | mobile 10/16px
+  4. Logo      :  64px -> 92px | tablet 80px | mobile 70px
+  5. Menu      :  padding deu 16px, gach chan khi hover, mau #0B2D42 -> #17805F
+  6. Menu con  :  do bong, nen trang, hover xanh (cho dropdown Products)
+  7. Tablet & mobile: menu tu thu thanh nut hamburger, mo full width
+  8. Nut CTA   :  "Yeu Cau Bao Gia" -> "Request a Quote", co hieu ung hover,
+                  thu nho dan o tablet/mobile, an la co o mobile cho gon
+
+=================================================================
+ DA GHI XONG. Backup: vp_backup/19-20260824-055827.json
+ Mo lai site va bam Ctrl+F5.
+=================================================================
+
+======================================================================
+HOAN TAT.
