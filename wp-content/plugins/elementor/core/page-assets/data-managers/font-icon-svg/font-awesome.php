@@ -42,7 +42,21 @@ class Font_Awesome extends Base {
 
 		$icon_name = $icon_data['name'];
 
-		$svg_data = $file_data['icons'][ $icon_name ];
+		// Fallback for FA6 to FA5
+		if ( 'location-dot' === $icon_name ) {
+			$icon_name = 'map-marker-alt';
+		}
+
+		$svg_data = isset( $file_data['icons'][ $icon_name ] ) ? $file_data['icons'][ $icon_name ] : null;
+
+		if ( ! $svg_data ) {
+			return [
+				'width' => 0,
+				'height' => 0,
+				'path' => '',
+				'key' => $this->get_key(),
+			];
+		}
 
 		return [
 			'width' => $svg_data[0],
