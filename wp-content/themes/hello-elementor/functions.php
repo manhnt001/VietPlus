@@ -272,6 +272,7 @@ require HELLO_THEME_PATH . '/theme.php';
 
 HelloTheme\Theme::instance();
 
+/* product description */
 add_action('woocommerce_after_shop_loop_item_title', 'maia_product_description', 11);
 
 function maia_product_description() {
@@ -291,7 +292,9 @@ function maia_product_description() {
     echo wp_kses_post($description);
     echo '</div>';
 }
+/* end product description */
 
+/* add button */
 add_filter( 'woocommerce_product_add_to_cart_text', function( $text ) {
     return 'Explore Product →';
 } );
