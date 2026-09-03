@@ -270,6 +270,33 @@ function vietplus_custom_elementor_email_template( $message ) {
         }
     }
 
+    $is_catalogue = ( stripos( $form_title, 'catalogue' ) !== false || stripos( $form_title, 'catalog' ) !== false );
+    $is_email_2 = false;
+    
+    // Check if this is Email 2 (sent to customer) by inspecting the trace object
+    foreach ( $trace as $t ) {
+        if ( isset($t['object']) && is_object($t['object']) ) {
+            $obj_class = get_class($t['object']);
+            if ( stripos($obj_class, 'email2') !== false ) {
+                $is_email_2 = true;
+                break;
+            }
+        }
+    }
+
+    if ( $is_email_2 ) {
+        $greeting_text = 'Xin chào! Cảm ơn bạn đã quan tâm đến sản phẩm của VietPlus:';
+        $footer_text = 'Chúng tôi sẽ sớm liên hệ lại với bạn. Xin cảm ơn!';
+    } else {
+        $greeting_text = $is_catalogue 
+            ? 'Xin chào! Có một khách hàng vừa đăng ký tải Catalogue từ Website:' 
+            : 'Xin chào! Có một khách hàng vừa gửi liên hệ từ Website:';
+        
+        $footer_text = $is_catalogue
+            ? 'Khách hàng này đã nhận được link tải Catalogue. Vui lòng lưu trữ thông tin để chăm sóc sau này!'
+            : 'Vui lòng phản hồi khách hàng trong thời gian sớm nhất để tăng tỷ lệ chốt đơn!';
+    }
+
     $header = '<div class="vietplus-email-wrapper" style="font-family: Arial, Helvetica, sans-serif; background-color: #f0f7f4; padding: 40px 20px; margin: 0;">
     <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 10px; overflow: hidden; border: 1px solid #e5e7eb; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
         
@@ -280,14 +307,14 @@ function vietplus_custom_elementor_email_template( $message ) {
         
         <div style="padding: 30px 25px; color: #0B2D42; line-height: 1.6;">
             <p style="font-size: 16px; margin-top: 0; margin-bottom: 20px; font-weight: bold; color: #17805F;">
-                Xin chào! Có một khách hàng vừa gửi liên hệ từ Website:
+                ' . $greeting_text . '
             </p>
             
             <div style="background-color: #FAFCFB; padding: 20px; border-radius: 8px; border: 1px dashed #c1d5ce; font-size: 15px;">';
 
     $footer = '</div>
             <p style="margin-top: 25px; font-size: 14px; color: #666;">
-                Vui lòng phản hồi khách hàng trong thời gian sớm nhất để tăng tỷ lệ chốt đơn!
+                ' . $footer_text . '
             </p>
         </div>
         
