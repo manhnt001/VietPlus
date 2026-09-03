@@ -271,3 +271,31 @@ if ( ! function_exists( 'hello_elementor_body_open' ) ) {
 require HELLO_THEME_PATH . '/theme.php';
 
 HelloTheme\Theme::instance();
+
+add_action('woocommerce_after_shop_loop_item_title', 'maia_product_description', 11);
+
+function maia_product_description() {
+    global $product;
+
+    if (!$product) {
+        return;
+    }
+
+    $description = $product->get_description();
+
+    if (empty($description)) {
+        return;
+    }
+
+    echo '<div class="maia-product-description">';
+    echo wp_kses_post($description);
+    echo '</div>';
+}
+
+add_filter( 'woocommerce_product_add_to_cart_text', function( $text ) {
+    return 'Explore Product →';
+} );
+
+add_filter( 'woocommerce_loop_add_to_cart_link', function( $html ) {
+    return str_replace( 'Read more', 'Explore Product →', $html );
+}, 10 );
