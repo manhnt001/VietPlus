@@ -59,6 +59,9 @@ define( 'NONCE_SALT',       ';q*T_4Shn&?zGR+>G4_cr%fDVxpopeYLKAu1AzUh1Q26?W[xLP}
 
 /**#@-*/
 
+define('WP_HOME', 'http://localhost/vietplus');
+define('WP_SITEURL', 'http://localhost/vietplus');
+
 /**
  * WordPress database table prefix.
  *
