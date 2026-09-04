@@ -302,3 +302,61 @@ add_filter( 'woocommerce_product_add_to_cart_text', function( $text ) {
 add_filter( 'woocommerce_loop_add_to_cart_link', function( $html ) {
     return str_replace( 'Read more', 'Explore Product →', $html );
 }, 10 );
+
+/* custom pagination list product */
+add_filter('woocommerce_pagination_args', function ($args) {
+    $args['end_size'] = 1;
+    $args['mid_size'] = 0;
+    return $args;
+});
+/* end pagination */
+
+/* custom css for single post headings */
+add_action('wp_head', function() {
+    echo '<style>
+        .elementor-widget-theme-post-content h1, .elementor-widget-theme-post-content h1 * { font-size: 32px !important; line-height: 1.3 !important; margin-bottom: 20px !important; }
+        .elementor-widget-theme-post-content h2, .elementor-widget-theme-post-content h2 * { font-size: 26px !important; line-height: 1.35 !important; margin-top: 30px !important; margin-bottom: 15px !important; }
+        .elementor-widget-theme-post-content h3, .elementor-widget-theme-post-content h3 * { font-size: 22px !important; line-height: 1.4 !important; margin-top: 25px !important; margin-bottom: 12px !important; }
+        .elementor-widget-theme-post-content h4, .elementor-widget-theme-post-content h4 * { font-size: 18px !important; line-height: 1.4 !important; margin-top: 20px !important; margin-bottom: 10px !important; }
+        
+        /* Blog Archive Custom Styles */
+        .elementor-posts-container .elementor-post__card {
+            border-radius: 12px;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            background: #fff;
+            overflow: hidden;
+        }
+        .elementor-posts-container .elementor-post__card:hover {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+        .elementor-posts-container .elementor-post__title a {
+            color: #333333;
+            transition: color 0.3s ease;
+            font-weight: 700;
+        }
+        .elementor-posts-container .elementor-post__title a:hover {
+            color: #F09218;
+        }
+        .elementor-posts-container .elementor-post__read-more {
+            color: #F09218;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .elementor-posts-container .elementor-post__meta-data {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+        .elementor-posts-container .elementor-post__excerpt {
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+    </style>';
+}, 999);

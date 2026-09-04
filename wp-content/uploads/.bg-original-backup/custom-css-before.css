@@ -1,0 +1,131 @@
+/* Fit Khung ảnh product */
+.elementor-widget-woocommerce-products ul.products li.product img {
+    width: 100%;
+    aspect-ratio: 424.6667 / 200;
+    height: auto !important;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+}
+
+/* Custom title for list product */
+/* Product item không được phình theo nội dung */
+.woocommerce ul.products li.product,
+.elementor-widget-woocommerce-products ul.products li.product {
+    min-width: 0;
+}
+
+/* Product title: 1 dòng + ... */
+.woocommerce ul.products li.product .woocommerce-loop-product__title,
+.elementor-widget-woocommerce-products .woocommerce-loop-product__title {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    
+    min-width: 0;
+    box-sizing: border-box;
+	  padding: 8px 16px;
+}
+
+/* Add description for list product*/
+.maia-product-description {
+    font-family: "Inter", Sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: #090909;
+	  padding: 0 16px;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.woocommerce nav.woocommerce-pagination ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: none;
+}
+
+/* Custom phân trang for list product */
+.woocommerce nav.woocommerce-pagination ul li {
+    border: none;
+	
+}
+
+.woocommerce nav.woocommerce-pagination ul li a,
+.woocommerce nav.woocommerce-pagination ul li span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    
+    border-radius: 50%;
+    border: 1px solid #E5E5E5;
+    
+    font-family: "Inter", Sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    
+    color: #090909;
+    background: #fff;
+    
+    transition: all 0.2s ease;
+}
+
+/* Hover */
+.woocommerce nav.woocommerce-pagination ul li a:hover {
+    background: #237A57;
+    border-color: #237A57;
+    color: #fff;
+}
+
+/* Active */
+.woocommerce nav.woocommerce-pagination ul li span.current {
+    background: #237A57;
+    border-color: #237A57;
+    color: #fff;
+}
+
+/* Custom readmore for list product */
+.elementor-widget-woocommerce-products.elementor-wc-products ul.products li.product .button{
+	padding: 0px 16px !important;
+	margin-bottom: 16px !important;
+}
+
+/* Fixed image box for the shop / category listing */
+/* Every thumbnail gets the same frame on a white ground, so the products in a
+   row start and finish at the same height whatever shape the photo is. */
+main.site-main ul.products li.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    object-position: center center;
+    background-color: #fff;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* Keep the two clamped lines reserved even for a short description */
+main.site-main ul.products li.product .maia-product-description {
+    min-height: 42px;
+}
+
+@media (max-width: 1024px) {
+    main.site-main ul.products li.product img { height: 240px; }
+}
+
+@media (max-width: 767px) {
+    main.site-main ul.products li.product img { height: 200px; }
+}

@@ -226,13 +226,30 @@ function vietplus_render_certifications() {
     }
     
     if( empty($certs_list) ) return '';
+
+    // These are not all the same kind of thing: SMETA is an ethical audit of a
+    // site and FDA is a registration, so neither reads as a "compliance
+    // standard". Anything unmapped falls back to the generic wording.
+    $cert_notes = array(
+        'HACCP'      => 'Food safety management system',
+        'ISO 22000'  => 'Food safety management system',
+        'FSSC 22000' => 'GFSI-recognised food safety certification',
+        'BRC'        => 'GFSI-recognised global food safety standard',
+        'BRCGS'      => 'GFSI-recognised global food safety standard',
+        'HALAL'      => 'Halal certification for export markets',
+        'KOSHER'     => 'Kosher certification for export markets',
+        'FDA'        => 'US FDA facility registration',
+        'SGF'        => 'Juice industry voluntary control system',
+        'SMETA'      => 'Sedex ethical trade audit',
+    );
+
     ob_start();
     ?>
     <div class="vp-cert-grid">
         <?php foreach ( $certs_list as $cert ) : ?>
         <div class="vp-cert-card">
             <h4><?php echo esc_html($cert); ?></h4>
-            <p>International compliance standard</p>
+            <p><?php echo esc_html( isset($cert_notes[ strtoupper(trim($cert)) ]) ? $cert_notes[ strtoupper(trim($cert)) ] : 'International compliance standard' ); ?></p>
         </div>
         <?php endforeach; ?>
     </div>

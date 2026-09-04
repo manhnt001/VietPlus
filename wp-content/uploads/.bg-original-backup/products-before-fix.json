@@ -1,0 +1,1970 @@
+{
+    "773": {
+        "title": "Pineapple Juice",
+        "status": "publish",
+        "content": "Ready-to-drink pineapple juice sourced directly from a 5,500-hectare material zone in Vietnam.",
+        "excerpt": "Processed and packed to maintain natural flavor for international distribution.",
+        "thumb": 0,
+        "acf": {
+            "moq_lead_time": "1 x 20ft container",
+            "shelf_life": "24 months",
+            "spec_table": [
+                {
+                    "spec_label": "Origin",
+                    "spec_value": "Vietnam (Gia Lai, Ninh Binh)"
+                },
+                {
+                    "spec_label": "Volume",
+                    "spec_value": "250ml / 300ml"
+                },
+                {
+                    "spec_label": "Storage",
+                    "spec_value": "Ambient temperature, away from direct sunlight"
+                }
+            ],
+            "packaging_options_repeater": [
+                {
+                    "pack_title": "Packaging Options",
+                    "pack_desc": "Tetra Pak, Tetra Recart, Aluminum Cans"
+                }
+            ],
+            "certifications_repeater": [
+                {
+                    "cert_name": "HACCP"
+                },
+                {
+                    "cert_name": "ISO 22000"
+                },
+                {
+                    "cert_name": "BRC"
+                },
+                {
+                    "cert_name": "HALAL"
+                },
+                {
+                    "cert_name": "KOSHER"
+                },
+                {
+                    "cert_name": "FDA"
+                },
+                {
+                    "cert_name": "FSSC 22000"
+                },
+                {
+                    "cert_name": "SGF"
+                },
+                {
+                    "cert_name": "SMETA"
+                }
+            ]
+        },
+        "meta": {
+            "_visibility": [
+                "visible"
+            ],
+            "_stock_status": [
+                "instock"
+            ],
+            "_edit_lock": [
+                "1788425271:1"
+            ],
+            "_elementor_global_class_usage_indexed": [
+                "1"
+            ],
+            "moq_lead_time": [
+                "1 x 20ft container"
+            ],
+            "_moq_lead_time": [
+                "field_moq_lead_time"
+            ],
+            "shelf_life": [
+                "24 months"
+            ],
+            "_shelf_life": [
+                "field_shelf_life"
+            ],
+            "spec_table": [
+                "3"
+            ],
+            "_spec_table": [
+                "field_spec_table"
+            ],
+            "spec_table_0_spec_label": [
+                "Origin"
+            ],
+            "_spec_table_0_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_0_spec_value": [
+                "Vietnam (Gia Lai, Ninh Binh)"
+            ],
+            "_spec_table_0_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_1_spec_label": [
+                "Volume"
+            ],
+            "_spec_table_1_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_1_spec_value": [
+                "250ml / 300ml"
+            ],
+            "_spec_table_1_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_2_spec_label": [
+                "Storage"
+            ],
+            "_spec_table_2_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_2_spec_value": [
+                "Ambient temperature, away from direct sunlight"
+            ],
+            "_spec_table_2_spec_value": [
+                "field_spec_value"
+            ],
+            "packaging_options_repeater": [
+                "1"
+            ],
+            "_packaging_options_repeater": [
+                "field_packaging_options"
+            ],
+            "packaging_options_repeater_0_pack_title": [
+                "Packaging Options"
+            ],
+            "_packaging_options_repeater_0_pack_title": [
+                "field_pack_title"
+            ],
+            "packaging_options_repeater_0_pack_desc": [
+                "Tetra Pak, Tetra Recart, Aluminum Cans"
+            ],
+            "_packaging_options_repeater_0_pack_desc": [
+                "field_pack_desc"
+            ],
+            "certifications_repeater": [
+                "9"
+            ],
+            "_certifications_repeater": [
+                "field_certifications"
+            ],
+            "certifications_repeater_0_cert_name": [
+                "HACCP"
+            ],
+            "_certifications_repeater_0_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_1_cert_name": [
+                "ISO 22000"
+            ],
+            "_certifications_repeater_1_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_2_cert_name": [
+                "BRC"
+            ],
+            "_certifications_repeater_2_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_3_cert_name": [
+                "HALAL"
+            ],
+            "_certifications_repeater_3_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_4_cert_name": [
+                "KOSHER"
+            ],
+            "_certifications_repeater_4_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_5_cert_name": [
+                "FDA"
+            ],
+            "_certifications_repeater_5_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_6_cert_name": [
+                "FSSC 22000"
+            ],
+            "_certifications_repeater_6_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_7_cert_name": [
+                "SGF"
+            ],
+            "_certifications_repeater_7_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_8_cert_name": [
+                "SMETA"
+            ],
+            "_certifications_repeater_8_cert_name": [
+                "field_cert_name"
+            ]
+        }
+    },
+    "774": {
+        "title": "Mango Juice",
+        "status": "publish",
+        "content": "Tropical mango juice extracted from fresh Vietnamese mangoes.",
+        "excerpt": "Manufactured in automated facilities to ensure export-grade quality and safety.",
+        "thumb": 847,
+        "acf": {
+            "moq_lead_time": "1 x 20ft container",
+            "shelf_life": "24 months",
+            "spec_table": [
+                {
+                    "spec_label": "Origin",
+                    "spec_value": "Vietnam"
+                },
+                {
+                    "spec_label": "Volume",
+                    "spec_value": "250ml / 300ml"
+                },
+                {
+                    "spec_label": "Storage",
+                    "spec_value": "Ambient temperature"
+                }
+            ],
+            "packaging_options_repeater": [
+                {
+                    "pack_title": "Packaging Options",
+                    "pack_desc": "Tetra Pak, Tetra Recart, Aluminum Cans"
+                }
+            ],
+            "certifications_repeater": [
+                {
+                    "cert_name": "HACCP"
+                },
+                {
+                    "cert_name": "ISO 22000"
+                },
+                {
+                    "cert_name": "BRC"
+                },
+                {
+                    "cert_name": "HALAL"
+                },
+                {
+                    "cert_name": "KOSHER"
+                },
+                {
+                    "cert_name": "FDA"
+                },
+                {
+                    "cert_name": "FSSC 22000"
+                },
+                {
+                    "cert_name": "SGF"
+                },
+                {
+                    "cert_name": "SMETA"
+                }
+            ]
+        },
+        "meta": {
+            "_visibility": [
+                "visible"
+            ],
+            "_stock_status": [
+                "instock"
+            ],
+            "moq_lead_time": [
+                "1 x 20ft container"
+            ],
+            "_moq_lead_time": [
+                "field_moq_lead_time"
+            ],
+            "shelf_life": [
+                "24 months"
+            ],
+            "_shelf_life": [
+                "field_shelf_life"
+            ],
+            "spec_table": [
+                "3"
+            ],
+            "_spec_table": [
+                "field_spec_table"
+            ],
+            "spec_table_0_spec_label": [
+                "Origin"
+            ],
+            "_spec_table_0_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_0_spec_value": [
+                "Vietnam"
+            ],
+            "_spec_table_0_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_1_spec_label": [
+                "Volume"
+            ],
+            "_spec_table_1_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_1_spec_value": [
+                "250ml / 300ml"
+            ],
+            "_spec_table_1_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_2_spec_label": [
+                "Storage"
+            ],
+            "_spec_table_2_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_2_spec_value": [
+                "Ambient temperature"
+            ],
+            "_spec_table_2_spec_value": [
+                "field_spec_value"
+            ],
+            "packaging_options_repeater": [
+                "1"
+            ],
+            "_packaging_options_repeater": [
+                "field_packaging_options"
+            ],
+            "packaging_options_repeater_0_pack_title": [
+                "Packaging Options"
+            ],
+            "_packaging_options_repeater_0_pack_title": [
+                "field_pack_title"
+            ],
+            "packaging_options_repeater_0_pack_desc": [
+                "Tetra Pak, Tetra Recart, Aluminum Cans"
+            ],
+            "_packaging_options_repeater_0_pack_desc": [
+                "field_pack_desc"
+            ],
+            "certifications_repeater": [
+                "9"
+            ],
+            "_certifications_repeater": [
+                "field_certifications"
+            ],
+            "certifications_repeater_0_cert_name": [
+                "HACCP"
+            ],
+            "_certifications_repeater_0_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_1_cert_name": [
+                "ISO 22000"
+            ],
+            "_certifications_repeater_1_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_2_cert_name": [
+                "BRC"
+            ],
+            "_certifications_repeater_2_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_3_cert_name": [
+                "HALAL"
+            ],
+            "_certifications_repeater_3_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_4_cert_name": [
+                "KOSHER"
+            ],
+            "_certifications_repeater_4_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_5_cert_name": [
+                "FDA"
+            ],
+            "_certifications_repeater_5_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_6_cert_name": [
+                "FSSC 22000"
+            ],
+            "_certifications_repeater_6_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_7_cert_name": [
+                "SGF"
+            ],
+            "_certifications_repeater_7_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_8_cert_name": [
+                "SMETA"
+            ],
+            "_certifications_repeater_8_cert_name": [
+                "field_cert_name"
+            ],
+            "_edit_lock": [
+                "1788456886:1"
+            ],
+            "_edit_last": [
+                "1"
+            ],
+            "_thumbnail_id": [
+                "847"
+            ],
+            "total_sales": [
+                "0"
+            ],
+            "_tax_status": [
+                "taxable"
+            ],
+            "_tax_class": [
+                ""
+            ],
+            "_manage_stock": [
+                "no"
+            ],
+            "_backorders": [
+                "no"
+            ],
+            "_sold_individually": [
+                "no"
+            ],
+            "_virtual": [
+                "no"
+            ],
+            "_downloadable": [
+                "no"
+            ],
+            "_download_limit": [
+                "-1"
+            ],
+            "_download_expiry": [
+                "-1"
+            ],
+            "_stock": [
+                null
+            ],
+            "_wc_average_rating": [
+                "0"
+            ],
+            "_wc_review_count": [
+                "0"
+            ],
+            "_product_version": [
+                "11.0.1"
+            ]
+        }
+    },
+    "775": {
+        "title": "Peach Juice",
+        "status": "publish",
+        "content": "Sweet peach juice processed and packed in Vietnam.",
+        "excerpt": "Formulated for international retail and F&amp;B supply chains.",
+        "thumb": 851,
+        "acf": {
+            "moq_lead_time": "1 x 20ft container",
+            "shelf_life": "24 months",
+            "spec_table": [
+                {
+                    "spec_label": "Origin",
+                    "spec_value": "Vietnam"
+                },
+                {
+                    "spec_label": "Volume",
+                    "spec_value": "250ml / 300ml"
+                },
+                {
+                    "spec_label": "Storage",
+                    "spec_value": "Ambient temperature"
+                }
+            ],
+            "packaging_options_repeater": [
+                {
+                    "pack_title": "Packaging Options",
+                    "pack_desc": "Tetra Pak, Tetra Recart, Aluminum Cans"
+                }
+            ],
+            "certifications_repeater": [
+                {
+                    "cert_name": "HACCP"
+                },
+                {
+                    "cert_name": "ISO 22000"
+                },
+                {
+                    "cert_name": "BRC"
+                },
+                {
+                    "cert_name": "HALAL"
+                },
+                {
+                    "cert_name": "KOSHER"
+                },
+                {
+                    "cert_name": "FDA"
+                },
+                {
+                    "cert_name": "FSSC 22000"
+                },
+                {
+                    "cert_name": "SGF"
+                },
+                {
+                    "cert_name": "SMETA"
+                }
+            ]
+        },
+        "meta": {
+            "_visibility": [
+                "visible"
+            ],
+            "_stock_status": [
+                "instock"
+            ],
+            "moq_lead_time": [
+                "1 x 20ft container"
+            ],
+            "_moq_lead_time": [
+                "field_moq_lead_time"
+            ],
+            "shelf_life": [
+                "24 months"
+            ],
+            "_shelf_life": [
+                "field_shelf_life"
+            ],
+            "spec_table": [
+                "3"
+            ],
+            "_spec_table": [
+                "field_spec_table"
+            ],
+            "spec_table_0_spec_label": [
+                "Origin"
+            ],
+            "_spec_table_0_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_0_spec_value": [
+                "Vietnam"
+            ],
+            "_spec_table_0_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_1_spec_label": [
+                "Volume"
+            ],
+            "_spec_table_1_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_1_spec_value": [
+                "250ml / 300ml"
+            ],
+            "_spec_table_1_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_2_spec_label": [
+                "Storage"
+            ],
+            "_spec_table_2_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_2_spec_value": [
+                "Ambient temperature"
+            ],
+            "_spec_table_2_spec_value": [
+                "field_spec_value"
+            ],
+            "packaging_options_repeater": [
+                "1"
+            ],
+            "_packaging_options_repeater": [
+                "field_packaging_options"
+            ],
+            "packaging_options_repeater_0_pack_title": [
+                "Packaging Options"
+            ],
+            "_packaging_options_repeater_0_pack_title": [
+                "field_pack_title"
+            ],
+            "packaging_options_repeater_0_pack_desc": [
+                "Tetra Pak, Tetra Recart, Aluminum Cans"
+            ],
+            "_packaging_options_repeater_0_pack_desc": [
+                "field_pack_desc"
+            ],
+            "certifications_repeater": [
+                "9"
+            ],
+            "_certifications_repeater": [
+                "field_certifications"
+            ],
+            "certifications_repeater_0_cert_name": [
+                "HACCP"
+            ],
+            "_certifications_repeater_0_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_1_cert_name": [
+                "ISO 22000"
+            ],
+            "_certifications_repeater_1_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_2_cert_name": [
+                "BRC"
+            ],
+            "_certifications_repeater_2_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_3_cert_name": [
+                "HALAL"
+            ],
+            "_certifications_repeater_3_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_4_cert_name": [
+                "KOSHER"
+            ],
+            "_certifications_repeater_4_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_5_cert_name": [
+                "FDA"
+            ],
+            "_certifications_repeater_5_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_6_cert_name": [
+                "FSSC 22000"
+            ],
+            "_certifications_repeater_6_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_7_cert_name": [
+                "SGF"
+            ],
+            "_certifications_repeater_7_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_8_cert_name": [
+                "SMETA"
+            ],
+            "_certifications_repeater_8_cert_name": [
+                "field_cert_name"
+            ],
+            "_edit_lock": [
+                "1788457516:1"
+            ],
+            "_edit_last": [
+                "1"
+            ],
+            "_thumbnail_id": [
+                "851"
+            ],
+            "total_sales": [
+                "0"
+            ],
+            "_tax_status": [
+                "taxable"
+            ],
+            "_tax_class": [
+                ""
+            ],
+            "_manage_stock": [
+                "no"
+            ],
+            "_backorders": [
+                "no"
+            ],
+            "_sold_individually": [
+                "no"
+            ],
+            "_virtual": [
+                "no"
+            ],
+            "_downloadable": [
+                "no"
+            ],
+            "_download_limit": [
+                "-1"
+            ],
+            "_download_expiry": [
+                "-1"
+            ],
+            "_stock": [
+                null
+            ],
+            "_wc_average_rating": [
+                "0"
+            ],
+            "_wc_review_count": [
+                "0"
+            ],
+            "_product_version": [
+                "11.0.1"
+            ]
+        }
+    },
+    "776": {
+        "title": "Passion Fruit Juice",
+        "status": "publish",
+        "content": "Tangy passion fruit juice made from freshly harvested fruit.",
+        "excerpt": "Aseptic packaging ensures long shelf life without relying on artificial preservatives.",
+        "thumb": 852,
+        "acf": {
+            "moq_lead_time": "1 x 20ft container",
+            "shelf_life": "24 months",
+            "spec_table": [
+                {
+                    "spec_label": "Origin",
+                    "spec_value": "Vietnam"
+                },
+                {
+                    "spec_label": "Volume",
+                    "spec_value": "250ml / 300ml"
+                },
+                {
+                    "spec_label": "Storage",
+                    "spec_value": "Ambient temperature"
+                }
+            ],
+            "packaging_options_repeater": [
+                {
+                    "pack_title": "Packaging Options",
+                    "pack_desc": "Tetra Pak, Tetra Recart, Aluminum Cans"
+                }
+            ],
+            "certifications_repeater": [
+                {
+                    "cert_name": "HACCP"
+                },
+                {
+                    "cert_name": "ISO 22000"
+                },
+                {
+                    "cert_name": "BRC"
+                },
+                {
+                    "cert_name": "HALAL"
+                },
+                {
+                    "cert_name": "KOSHER"
+                },
+                {
+                    "cert_name": "FDA"
+                },
+                {
+                    "cert_name": "FSSC 22000"
+                },
+                {
+                    "cert_name": "SGF"
+                },
+                {
+                    "cert_name": "SMETA"
+                }
+            ]
+        },
+        "meta": {
+            "_visibility": [
+                "visible"
+            ],
+            "_stock_status": [
+                "instock"
+            ],
+            "moq_lead_time": [
+                "1 x 20ft container"
+            ],
+            "_moq_lead_time": [
+                "field_moq_lead_time"
+            ],
+            "shelf_life": [
+                "24 months"
+            ],
+            "_shelf_life": [
+                "field_shelf_life"
+            ],
+            "spec_table": [
+                "3"
+            ],
+            "_spec_table": [
+                "field_spec_table"
+            ],
+            "spec_table_0_spec_label": [
+                "Origin"
+            ],
+            "_spec_table_0_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_0_spec_value": [
+                "Vietnam"
+            ],
+            "_spec_table_0_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_1_spec_label": [
+                "Volume"
+            ],
+            "_spec_table_1_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_1_spec_value": [
+                "250ml / 300ml"
+            ],
+            "_spec_table_1_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_2_spec_label": [
+                "Storage"
+            ],
+            "_spec_table_2_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_2_spec_value": [
+                "Ambient temperature"
+            ],
+            "_spec_table_2_spec_value": [
+                "field_spec_value"
+            ],
+            "packaging_options_repeater": [
+                "1"
+            ],
+            "_packaging_options_repeater": [
+                "field_packaging_options"
+            ],
+            "packaging_options_repeater_0_pack_title": [
+                "Packaging Options"
+            ],
+            "_packaging_options_repeater_0_pack_title": [
+                "field_pack_title"
+            ],
+            "packaging_options_repeater_0_pack_desc": [
+                "Tetra Pak, Tetra Recart, Aluminum Cans"
+            ],
+            "_packaging_options_repeater_0_pack_desc": [
+                "field_pack_desc"
+            ],
+            "certifications_repeater": [
+                "9"
+            ],
+            "_certifications_repeater": [
+                "field_certifications"
+            ],
+            "certifications_repeater_0_cert_name": [
+                "HACCP"
+            ],
+            "_certifications_repeater_0_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_1_cert_name": [
+                "ISO 22000"
+            ],
+            "_certifications_repeater_1_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_2_cert_name": [
+                "BRC"
+            ],
+            "_certifications_repeater_2_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_3_cert_name": [
+                "HALAL"
+            ],
+            "_certifications_repeater_3_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_4_cert_name": [
+                "KOSHER"
+            ],
+            "_certifications_repeater_4_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_5_cert_name": [
+                "FDA"
+            ],
+            "_certifications_repeater_5_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_6_cert_name": [
+                "FSSC 22000"
+            ],
+            "_certifications_repeater_6_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_7_cert_name": [
+                "SGF"
+            ],
+            "_certifications_repeater_7_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_8_cert_name": [
+                "SMETA"
+            ],
+            "_certifications_repeater_8_cert_name": [
+                "field_cert_name"
+            ],
+            "_edit_lock": [
+                "1788457705:1"
+            ],
+            "_edit_last": [
+                "1"
+            ],
+            "_thumbnail_id": [
+                "852"
+            ],
+            "total_sales": [
+                "0"
+            ],
+            "_tax_status": [
+                "taxable"
+            ],
+            "_tax_class": [
+                ""
+            ],
+            "_manage_stock": [
+                "no"
+            ],
+            "_backorders": [
+                "no"
+            ],
+            "_sold_individually": [
+                "no"
+            ],
+            "_virtual": [
+                "no"
+            ],
+            "_downloadable": [
+                "no"
+            ],
+            "_download_limit": [
+                "-1"
+            ],
+            "_download_expiry": [
+                "-1"
+            ],
+            "_stock": [
+                null
+            ],
+            "_wc_average_rating": [
+                "0"
+            ],
+            "_wc_review_count": [
+                "0"
+            ],
+            "_product_version": [
+                "11.0.1"
+            ]
+        }
+    },
+    "777": {
+        "title": "Orange Juice",
+        "status": "publish",
+        "content": "Citrus orange juice processed in automated facilities.",
+        "excerpt": "Packaged to meet global distribution standards for B2B importers.",
+        "thumb": 853,
+        "acf": {
+            "moq_lead_time": "1 x 20ft container",
+            "shelf_life": "24 months",
+            "spec_table": [
+                {
+                    "spec_label": "Origin",
+                    "spec_value": "Vietnam"
+                },
+                {
+                    "spec_label": "Volume",
+                    "spec_value": "250ml / 300ml / standard cans"
+                },
+                {
+                    "spec_label": "Storage",
+                    "spec_value": "Ambient temperature"
+                }
+            ],
+            "packaging_options_repeater": [
+                {
+                    "pack_title": "Packaging Options",
+                    "pack_desc": "Tetra Pak, Tetra Recart, Aluminum Cans"
+                }
+            ],
+            "certifications_repeater": [
+                {
+                    "cert_name": "HACCP"
+                },
+                {
+                    "cert_name": "ISO 22000"
+                },
+                {
+                    "cert_name": "BRC"
+                },
+                {
+                    "cert_name": "HALAL"
+                },
+                {
+                    "cert_name": "KOSHER"
+                },
+                {
+                    "cert_name": "FDA"
+                },
+                {
+                    "cert_name": "FSSC 22000"
+                },
+                {
+                    "cert_name": "SGF"
+                },
+                {
+                    "cert_name": "SMETA"
+                }
+            ]
+        },
+        "meta": {
+            "_visibility": [
+                "visible"
+            ],
+            "_stock_status": [
+                "instock"
+            ],
+            "moq_lead_time": [
+                "1 x 20ft container"
+            ],
+            "_moq_lead_time": [
+                "field_moq_lead_time"
+            ],
+            "shelf_life": [
+                "24 months"
+            ],
+            "_shelf_life": [
+                "field_shelf_life"
+            ],
+            "spec_table": [
+                "3"
+            ],
+            "_spec_table": [
+                "field_spec_table"
+            ],
+            "spec_table_0_spec_label": [
+                "Origin"
+            ],
+            "_spec_table_0_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_0_spec_value": [
+                "Vietnam"
+            ],
+            "_spec_table_0_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_1_spec_label": [
+                "Volume"
+            ],
+            "_spec_table_1_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_1_spec_value": [
+                "250ml / 300ml / standard cans"
+            ],
+            "_spec_table_1_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_2_spec_label": [
+                "Storage"
+            ],
+            "_spec_table_2_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_2_spec_value": [
+                "Ambient temperature"
+            ],
+            "_spec_table_2_spec_value": [
+                "field_spec_value"
+            ],
+            "packaging_options_repeater": [
+                "1"
+            ],
+            "_packaging_options_repeater": [
+                "field_packaging_options"
+            ],
+            "packaging_options_repeater_0_pack_title": [
+                "Packaging Options"
+            ],
+            "_packaging_options_repeater_0_pack_title": [
+                "field_pack_title"
+            ],
+            "packaging_options_repeater_0_pack_desc": [
+                "Tetra Pak, Tetra Recart, Aluminum Cans"
+            ],
+            "_packaging_options_repeater_0_pack_desc": [
+                "field_pack_desc"
+            ],
+            "certifications_repeater": [
+                "9"
+            ],
+            "_certifications_repeater": [
+                "field_certifications"
+            ],
+            "certifications_repeater_0_cert_name": [
+                "HACCP"
+            ],
+            "_certifications_repeater_0_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_1_cert_name": [
+                "ISO 22000"
+            ],
+            "_certifications_repeater_1_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_2_cert_name": [
+                "BRC"
+            ],
+            "_certifications_repeater_2_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_3_cert_name": [
+                "HALAL"
+            ],
+            "_certifications_repeater_3_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_4_cert_name": [
+                "KOSHER"
+            ],
+            "_certifications_repeater_4_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_5_cert_name": [
+                "FDA"
+            ],
+            "_certifications_repeater_5_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_6_cert_name": [
+                "FSSC 22000"
+            ],
+            "_certifications_repeater_6_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_7_cert_name": [
+                "SGF"
+            ],
+            "_certifications_repeater_7_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_8_cert_name": [
+                "SMETA"
+            ],
+            "_certifications_repeater_8_cert_name": [
+                "field_cert_name"
+            ],
+            "_edit_lock": [
+                "1788457993:1"
+            ],
+            "_edit_last": [
+                "1"
+            ],
+            "_thumbnail_id": [
+                "853"
+            ],
+            "total_sales": [
+                "0"
+            ],
+            "_tax_status": [
+                "taxable"
+            ],
+            "_tax_class": [
+                ""
+            ],
+            "_manage_stock": [
+                "no"
+            ],
+            "_backorders": [
+                "no"
+            ],
+            "_sold_individually": [
+                "no"
+            ],
+            "_virtual": [
+                "no"
+            ],
+            "_downloadable": [
+                "no"
+            ],
+            "_download_limit": [
+                "-1"
+            ],
+            "_download_expiry": [
+                "-1"
+            ],
+            "_stock": [
+                null
+            ],
+            "_wc_average_rating": [
+                "0"
+            ],
+            "_wc_review_count": [
+                "0"
+            ],
+            "_product_version": [
+                "11.0.1"
+            ]
+        }
+    },
+    "778": {
+        "title": "Banana Juice",
+        "status": "publish",
+        "content": "Smooth banana juice utilizing high-quality agricultural inputs from Vietnam.",
+        "excerpt": "Smooth banana juice utilizing high-quality agricultural inputs from Vietnam.",
+        "thumb": 850,
+        "acf": {
+            "moq_lead_time": "1 x 20ft container",
+            "shelf_life": "24 months",
+            "spec_table": [
+                {
+                    "spec_label": "Origin",
+                    "spec_value": "Vietnam"
+                },
+                {
+                    "spec_label": "Volume",
+                    "spec_value": "250ml / 300ml"
+                },
+                {
+                    "spec_label": "Storage",
+                    "spec_value": "Ambient temperature"
+                }
+            ],
+            "packaging_options_repeater": [
+                {
+                    "pack_title": "Packaging Options",
+                    "pack_desc": "Tetra Pak, Tetra Recart, Aluminum Cans"
+                }
+            ],
+            "certifications_repeater": [
+                {
+                    "cert_name": "HACCP"
+                },
+                {
+                    "cert_name": "ISO 22000"
+                },
+                {
+                    "cert_name": "BRC"
+                },
+                {
+                    "cert_name": "HALAL"
+                },
+                {
+                    "cert_name": "KOSHER"
+                },
+                {
+                    "cert_name": "FDA"
+                },
+                {
+                    "cert_name": "FSSC 22000"
+                },
+                {
+                    "cert_name": "SGF"
+                },
+                {
+                    "cert_name": "SMETA"
+                }
+            ]
+        },
+        "meta": {
+            "_visibility": [
+                "visible"
+            ],
+            "_stock_status": [
+                "instock"
+            ],
+            "moq_lead_time": [
+                "1 x 20ft container"
+            ],
+            "_moq_lead_time": [
+                "field_moq_lead_time"
+            ],
+            "shelf_life": [
+                "24 months"
+            ],
+            "_shelf_life": [
+                "field_shelf_life"
+            ],
+            "spec_table": [
+                "3"
+            ],
+            "_spec_table": [
+                "field_spec_table"
+            ],
+            "spec_table_0_spec_label": [
+                "Origin"
+            ],
+            "_spec_table_0_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_0_spec_value": [
+                "Vietnam"
+            ],
+            "_spec_table_0_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_1_spec_label": [
+                "Volume"
+            ],
+            "_spec_table_1_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_1_spec_value": [
+                "250ml / 300ml"
+            ],
+            "_spec_table_1_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_2_spec_label": [
+                "Storage"
+            ],
+            "_spec_table_2_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_2_spec_value": [
+                "Ambient temperature"
+            ],
+            "_spec_table_2_spec_value": [
+                "field_spec_value"
+            ],
+            "packaging_options_repeater": [
+                "1"
+            ],
+            "_packaging_options_repeater": [
+                "field_packaging_options"
+            ],
+            "packaging_options_repeater_0_pack_title": [
+                "Packaging Options"
+            ],
+            "_packaging_options_repeater_0_pack_title": [
+                "field_pack_title"
+            ],
+            "packaging_options_repeater_0_pack_desc": [
+                "Tetra Pak, Tetra Recart, Aluminum Cans"
+            ],
+            "_packaging_options_repeater_0_pack_desc": [
+                "field_pack_desc"
+            ],
+            "certifications_repeater": [
+                "9"
+            ],
+            "_certifications_repeater": [
+                "field_certifications"
+            ],
+            "certifications_repeater_0_cert_name": [
+                "HACCP"
+            ],
+            "_certifications_repeater_0_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_1_cert_name": [
+                "ISO 22000"
+            ],
+            "_certifications_repeater_1_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_2_cert_name": [
+                "BRC"
+            ],
+            "_certifications_repeater_2_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_3_cert_name": [
+                "HALAL"
+            ],
+            "_certifications_repeater_3_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_4_cert_name": [
+                "KOSHER"
+            ],
+            "_certifications_repeater_4_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_5_cert_name": [
+                "FDA"
+            ],
+            "_certifications_repeater_5_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_6_cert_name": [
+                "FSSC 22000"
+            ],
+            "_certifications_repeater_6_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_7_cert_name": [
+                "SGF"
+            ],
+            "_certifications_repeater_7_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_8_cert_name": [
+                "SMETA"
+            ],
+            "_certifications_repeater_8_cert_name": [
+                "field_cert_name"
+            ],
+            "_edit_lock": [
+                "1788457307:1"
+            ],
+            "_edit_last": [
+                "1"
+            ],
+            "_thumbnail_id": [
+                "850"
+            ],
+            "total_sales": [
+                "0"
+            ],
+            "_tax_status": [
+                "taxable"
+            ],
+            "_tax_class": [
+                ""
+            ],
+            "_manage_stock": [
+                "no"
+            ],
+            "_backorders": [
+                "no"
+            ],
+            "_sold_individually": [
+                "no"
+            ],
+            "_virtual": [
+                "no"
+            ],
+            "_downloadable": [
+                "no"
+            ],
+            "_download_limit": [
+                "-1"
+            ],
+            "_download_expiry": [
+                "-1"
+            ],
+            "_stock": [
+                null
+            ],
+            "_wc_average_rating": [
+                "0"
+            ],
+            "_wc_review_count": [
+                "0"
+            ],
+            "_product_version": [
+                "11.0.1"
+            ]
+        }
+    },
+    "779": {
+        "title": "Lychee Juice",
+        "status": "publish",
+        "content": "Sweet lychee juice derived from fresh Vietnamese lychees.",
+        "excerpt": "Manufactured in certified facilities for safe international export.",
+        "thumb": 849,
+        "acf": {
+            "moq_lead_time": "1 x 20ft container",
+            "shelf_life": "24 months",
+            "spec_table": [
+                {
+                    "spec_label": "Origin",
+                    "spec_value": "Vietnam"
+                },
+                {
+                    "spec_label": "Volume",
+                    "spec_value": "250ml / 300ml"
+                },
+                {
+                    "spec_label": "Storage",
+                    "spec_value": "Ambient temperature"
+                }
+            ],
+            "packaging_options_repeater": [
+                {
+                    "pack_title": "Packaging Options",
+                    "pack_desc": "Tetra Pak, Tetra Recart, Aluminum Cans"
+                }
+            ],
+            "certifications_repeater": [
+                {
+                    "cert_name": "HACCP"
+                },
+                {
+                    "cert_name": "ISO 22000"
+                },
+                {
+                    "cert_name": "BRC"
+                },
+                {
+                    "cert_name": "HALAL"
+                },
+                {
+                    "cert_name": "KOSHER"
+                },
+                {
+                    "cert_name": "FDA"
+                },
+                {
+                    "cert_name": "FSSC 22000"
+                },
+                {
+                    "cert_name": "SGF"
+                },
+                {
+                    "cert_name": "SMETA"
+                }
+            ]
+        },
+        "meta": {
+            "_visibility": [
+                "visible"
+            ],
+            "_stock_status": [
+                "instock"
+            ],
+            "moq_lead_time": [
+                "1 x 20ft container"
+            ],
+            "_moq_lead_time": [
+                "field_moq_lead_time"
+            ],
+            "shelf_life": [
+                "24 months"
+            ],
+            "_shelf_life": [
+                "field_shelf_life"
+            ],
+            "spec_table": [
+                "3"
+            ],
+            "_spec_table": [
+                "field_spec_table"
+            ],
+            "spec_table_0_spec_label": [
+                "Origin"
+            ],
+            "_spec_table_0_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_0_spec_value": [
+                "Vietnam"
+            ],
+            "_spec_table_0_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_1_spec_label": [
+                "Volume"
+            ],
+            "_spec_table_1_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_1_spec_value": [
+                "250ml / 300ml"
+            ],
+            "_spec_table_1_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_2_spec_label": [
+                "Storage"
+            ],
+            "_spec_table_2_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_2_spec_value": [
+                "Ambient temperature"
+            ],
+            "_spec_table_2_spec_value": [
+                "field_spec_value"
+            ],
+            "packaging_options_repeater": [
+                "1"
+            ],
+            "_packaging_options_repeater": [
+                "field_packaging_options"
+            ],
+            "packaging_options_repeater_0_pack_title": [
+                "Packaging Options"
+            ],
+            "_packaging_options_repeater_0_pack_title": [
+                "field_pack_title"
+            ],
+            "packaging_options_repeater_0_pack_desc": [
+                "Tetra Pak, Tetra Recart, Aluminum Cans"
+            ],
+            "_packaging_options_repeater_0_pack_desc": [
+                "field_pack_desc"
+            ],
+            "certifications_repeater": [
+                "9"
+            ],
+            "_certifications_repeater": [
+                "field_certifications"
+            ],
+            "certifications_repeater_0_cert_name": [
+                "HACCP"
+            ],
+            "_certifications_repeater_0_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_1_cert_name": [
+                "ISO 22000"
+            ],
+            "_certifications_repeater_1_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_2_cert_name": [
+                "BRC"
+            ],
+            "_certifications_repeater_2_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_3_cert_name": [
+                "HALAL"
+            ],
+            "_certifications_repeater_3_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_4_cert_name": [
+                "KOSHER"
+            ],
+            "_certifications_repeater_4_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_5_cert_name": [
+                "FDA"
+            ],
+            "_certifications_repeater_5_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_6_cert_name": [
+                "FSSC 22000"
+            ],
+            "_certifications_repeater_6_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_7_cert_name": [
+                "SGF"
+            ],
+            "_certifications_repeater_7_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_8_cert_name": [
+                "SMETA"
+            ],
+            "_certifications_repeater_8_cert_name": [
+                "field_cert_name"
+            ],
+            "_elementor_global_class_usage_indexed": [
+                "1"
+            ],
+            "_edit_lock": [
+                "1788457265:1"
+            ],
+            "_edit_last": [
+                "1"
+            ],
+            "_thumbnail_id": [
+                "849"
+            ],
+            "total_sales": [
+                "0"
+            ],
+            "_tax_status": [
+                "taxable"
+            ],
+            "_tax_class": [
+                ""
+            ],
+            "_manage_stock": [
+                "no"
+            ],
+            "_backorders": [
+                "no"
+            ],
+            "_sold_individually": [
+                "no"
+            ],
+            "_virtual": [
+                "no"
+            ],
+            "_downloadable": [
+                "no"
+            ],
+            "_download_limit": [
+                "-1"
+            ],
+            "_download_expiry": [
+                "-1"
+            ],
+            "_stock": [
+                null
+            ],
+            "_wc_average_rating": [
+                "0"
+            ],
+            "_wc_review_count": [
+                "0"
+            ],
+            "_product_version": [
+                "11.0.1"
+            ]
+        }
+    },
+    "844": {
+        "title": "Pineapple Juice",
+        "status": "publish",
+        "content": "<span style=\"font-weight: 400;\">Ready-to-drink pineapple juice sourced directly from a 5,500-hectare material zone in Vietnam. Processed and packed to maintain natural flavor for international distribution.</span>",
+        "excerpt": "",
+        "thumb": 846,
+        "acf": {
+            "moq_lead_time": "1 x 20ft container.",
+            "shelf_life": "Packaging Options: Tetra Pak, Tetra Recart, Aluminum Cans.",
+            "spec_table": [
+                {
+                    "spec_label": "Origin:",
+                    "spec_value": "Vietnam (Gia Lai, Ninh Binh)."
+                },
+                {
+                    "spec_label": "Volume:",
+                    "spec_value": "250ml / 300ml."
+                },
+                {
+                    "spec_label": "Shelf Life:",
+                    "spec_value": "24 months."
+                },
+                {
+                    "spec_label": "Storage:",
+                    "spec_value": "Ambient temperature, away from direct sunlight."
+                }
+            ],
+            "packaging_options_repeater": false,
+            "certifications_repeater": [
+                {
+                    "cert_name": "HACCP"
+                },
+                {
+                    "cert_name": "ISO 22000"
+                },
+                {
+                    "cert_name": "BRC"
+                },
+                {
+                    "cert_name": "HALAL"
+                },
+                {
+                    "cert_name": "KOSHER"
+                },
+                {
+                    "cert_name": "FDA"
+                },
+                {
+                    "cert_name": "FSSC 22000"
+                },
+                {
+                    "cert_name": "SGF"
+                },
+                {
+                    "cert_name": "SMETA"
+                }
+            ]
+        },
+        "meta": {
+            "_edit_last": [
+                "1"
+            ],
+            "_edit_lock": [
+                "1788456132:1"
+            ],
+            "_thumbnail_id": [
+                "846"
+            ],
+            "total_sales": [
+                "0"
+            ],
+            "_tax_status": [
+                "taxable"
+            ],
+            "_tax_class": [
+                ""
+            ],
+            "_manage_stock": [
+                "no"
+            ],
+            "_backorders": [
+                "no"
+            ],
+            "_sold_individually": [
+                "no"
+            ],
+            "_virtual": [
+                "no"
+            ],
+            "_downloadable": [
+                "no"
+            ],
+            "_download_limit": [
+                "-1"
+            ],
+            "_download_expiry": [
+                "-1"
+            ],
+            "_stock": [
+                null
+            ],
+            "_stock_status": [
+                "instock"
+            ],
+            "_wc_average_rating": [
+                "0"
+            ],
+            "_wc_review_count": [
+                "0"
+            ],
+            "_product_version": [
+                "11.0.1"
+            ],
+            "moq_lead_time": [
+                "1 x 20ft container."
+            ],
+            "_moq_lead_time": [
+                "field_moq_lead_time"
+            ],
+            "shelf_life": [
+                "Packaging Options: Tetra Pak, Tetra Recart, Aluminum Cans."
+            ],
+            "_shelf_life": [
+                "field_shelf_life"
+            ],
+            "spec_table_0_spec_label": [
+                "Origin:"
+            ],
+            "_spec_table_0_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_0_spec_value": [
+                "Vietnam (Gia Lai, Ninh Binh)."
+            ],
+            "_spec_table_0_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_1_spec_label": [
+                "Volume:"
+            ],
+            "_spec_table_1_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_1_spec_value": [
+                "250ml / 300ml."
+            ],
+            "_spec_table_1_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_2_spec_label": [
+                "Shelf Life:"
+            ],
+            "_spec_table_2_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_2_spec_value": [
+                "24 months."
+            ],
+            "_spec_table_2_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table_3_spec_label": [
+                "Storage:"
+            ],
+            "_spec_table_3_spec_label": [
+                "field_spec_label"
+            ],
+            "spec_table_3_spec_value": [
+                "Ambient temperature, away from direct sunlight."
+            ],
+            "_spec_table_3_spec_value": [
+                "field_spec_value"
+            ],
+            "spec_table": [
+                "4"
+            ],
+            "_spec_table": [
+                "field_spec_table"
+            ],
+            "packaging_options_repeater": [
+                ""
+            ],
+            "_packaging_options_repeater": [
+                "field_packaging_options"
+            ],
+            "certifications_repeater_0_cert_name": [
+                "HACCP"
+            ],
+            "_certifications_repeater_0_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_1_cert_name": [
+                "ISO 22000"
+            ],
+            "_certifications_repeater_1_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_2_cert_name": [
+                "BRC"
+            ],
+            "_certifications_repeater_2_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_3_cert_name": [
+                "HALAL"
+            ],
+            "_certifications_repeater_3_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_4_cert_name": [
+                "KOSHER"
+            ],
+            "_certifications_repeater_4_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_5_cert_name": [
+                "FDA"
+            ],
+            "_certifications_repeater_5_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_6_cert_name": [
+                "FSSC 22000"
+            ],
+            "_certifications_repeater_6_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_7_cert_name": [
+                "SGF"
+            ],
+            "_certifications_repeater_7_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater_8_cert_name": [
+                "SMETA"
+            ],
+            "_certifications_repeater_8_cert_name": [
+                "field_cert_name"
+            ],
+            "certifications_repeater": [
+                "9"
+            ],
+            "_certifications_repeater": [
+                "field_certifications"
+            ],
+            "_elementor_page_assets": [
+                "a:0:{}"
+            ],
+            "_elementor_global_class_usage_indexed": [
+                "1"
+            ]
+        }
+    }
+}
