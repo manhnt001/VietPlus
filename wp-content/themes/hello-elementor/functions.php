@@ -358,5 +358,79 @@ add_action('wp_head', function() {
             margin-bottom: 15px;
             line-height: 1.6;
         }
+        
+        /* Fix Elementor Swiper Loop Clone AOS Issue */
+        .swiper-slide-duplicate [data-aos], 
+        .swiper-slide-duplicate.swiper-slide [data-aos] {
+            opacity: 1 !important;
+            transform: none !important;
+            visibility: visible !important;
+        }
     </style>';
 }, 999);
+
+/* fix lỗi slide bản sao bị dính aos */
+add_action('wp_footer', function () {
+    ?>
+    <script>
+    jQuery(window).on('elementor/frontend/init', function () {
+
+        elementorFrontend.hooks.addAction(
+            'frontend/element_ready/loop-carousel.default',
+            function ($scope) {
+
+                setTimeout(function () {
+
+                    $scope.find('.swiper').each(function () {
+
+                        if (this.swiper) {
+                            var swiperInstance = this.swiper;
+
+                            var fixClonedSlides = function() {
+                                // Tìm tất cả các slide bản sao
+                                $scope.find('.swiper-slide-duplicate').each(function() {
+                                    var $clone = jQuery(this);
+                                    
+                                    // Gỡ bỏ hoàn toàn AOS animation trên các slide copy 
+                                    // để tránh việc AOS set opacity: 0 làm ẩn phần tử
+                                    $clone.find('[data-aos]').removeAttr('data-aos').removeClass('aos-init aos-animate');
+                                    
+                                    // Gỡ lazy load nếu có
+                                    $clone.find('img').each(function() {
+                                        var realSrc = jQuery(this).attr('data-src') || jQuery(this).attr('data-lazy-src');
+                                        if (realSrc) {
+                                            jQuery(this).attr('src', realSrc);
+                                        }
+                                        jQuery(this).removeAttr('loading').removeClass('lazyload lazyloaded');
+                                    });
+                                });
+                            };
+
+                            // Chạy hàm sửa lỗi
+                            fixClonedSlides();
+
+                            // Lắng nghe sự kiện để cập nhật liên tục mỗi khi cuộn
+                            swiperInstance.on('slideChangeTransitionEnd', function() {
+                                fixClonedSlides();
+                            });
+                            
+                            swiperInstance.on('loopFix', function() {
+                                fixClonedSlides();
+                            });
+
+                            // Cập nhật lại Carousel
+                            swiperInstance.update();
+                        }
+
+                    });
+
+                }, 500); 
+
+            }
+        );
+
+    });
+    </script>
+    <?php
+});
+
